@@ -2,7 +2,9 @@
 license: apache-2.0
 ---
 
-SexyGPT is a gpt2 model finetuned as an experiment on a private dirty talk dataset to test the behaviors of generative transformers.
+# SexyGPT By Hooking AI
+
+**SexyGPT** is a gpt2 model finetuned as an experiment on a private dirty talk dataset to test the behaviors of generative transformers.
 The model tuned based on 
 Boy Text: `hey, what's up?`
 AI Text: ** some dirty answer **
