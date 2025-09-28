@@ -5,7 +5,7 @@ language:
 metrics:
 - character
 library_name: flair
-pipeline_tag: text2text-generation
+pipeline_tag: text-generation
 tags:
 - not-for-all-audiences
 - Sex
