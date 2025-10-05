@@ -2,6 +2,7 @@
 license: apache-2.0
 language:
 - es
+- ar
 metrics:
 - character
 library_name: flair
